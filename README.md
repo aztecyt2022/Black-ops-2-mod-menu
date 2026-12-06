@@ -7,11 +7,9 @@
 DEV LOG:  Black ops II Version 1.11/1.10
 Loaded using GoldHEN Plugin loading system.
 
-also has an optional Addon off host mod menu you can load!
-
 -------------------------------------------------------
 -------------------------------------------------------
-
+Source being updated! CHECK BACK SOON!
 -------------------------------------------------------
 
 
@@ -20,7 +18,7 @@ also has an optional Addon off host mod menu you can load!
 ---- >SOURCES HAVE BEEN ADDED BACK FOR BOTH PLATFORMS< ----
 -------------------------------------------------------
 - >Mod menu: >R3D AC1D
-- >GAME:BLACK OPS II MP - >PS4(1.10+)
+- >GAME:BLACK OPS II MP/ZM - >PS4(1.10+)
 - >CONSOLE: PS3, RGH/BAD UPDATE, - >PS4 9.00+,
 - >MENU VERSION CLASSIC CONSOLE: V2.2(- >RETIRED)
 - >MENU VERSION PS4: V3.56B/0.7B3
