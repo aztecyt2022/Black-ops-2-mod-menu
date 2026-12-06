@@ -15,7 +15,7 @@ Source being updated! CHECK BACK SOON!
 
 
 -------------------------------------------------------
----- >SOURCES HAVE BEEN ADDED BACK FOR BOTH PLATFORMS< ----
+---- >Source being updated< ----
 -------------------------------------------------------
 - >Mod menu: >R3D AC1D
 - >GAME:BLACK OPS II MP/ZM - >PS4(1.10+)
