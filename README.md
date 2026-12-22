@@ -20,8 +20,6 @@ Source being updated! CHECK BACK SOON!
 - >Mod menu: >R3D AC1D
 - >GAME:BLACK OPS II MP/ZM - >PS4(1.10+)
 - >CONSOLE: PS3, RGH/BAD UPDATE, - >PS4 9.00+,
-- >MENU VERSION CLASSIC CONSOLE: V3.56B1
-- >MENU VERSION PS4: V3.56B2/0.90
 -------------------------------------------------------------
 - >LAST UPDATED ON 2026/12/5 @ 8:55PM NL
 -------------------------------------------------------------
