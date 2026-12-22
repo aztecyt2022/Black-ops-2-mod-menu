@@ -16,13 +16,16 @@ DEV Update: New source is being checked and will be ready next update.
 ---- >Source being updated< ----
 -------------------------------------------------------
 - >Mod menu: >R3D AC1D
-- >GAME:BLACK OPS II MP/ZM - >PS4(1.10+)
+- >GAME:BLACK OPS II MP/ZM - >PS4(1.10/1.11)
 - >CONSOLE: PS3 + HEN/CFW, RGH/Softmod - >PS4 9.00+,
 -------------------------------------------------------------
 - >UPDATED ON 2026/12/22 @ 6:07PM
 -------------------------------------------------------------
 -------------------------------------------------------------
 -------------------------------------------------------------
+Known issues: 
+Cannot lan play with retail consoles. U.I compatibility issue(No fix planned)
+(I do not want retail consoles connecting via lan to use the menu. please do not ask for a fix I will not provide it!)
 -------------------------------------------------------------
 -------------------------------------------------------------
---------------------------------------------------------------
+-------------------------------------------------------------
