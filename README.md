@@ -4,7 +4,8 @@
 -------------------------------------------------------
 -------------------------------------------------------
 
-DEV Update: New source is being checked and will be ready next update.
+DEV Update: Source ready.
+Update pushed
 
 -------------------------------------------------------
 -------------------------------------------------------
@@ -13,7 +14,7 @@ DEV Update: New source is being checked and will be ready next update.
 
 
 -------------------------------------------------------
----- >Source being updated< ----
+---- >New Source Added.< ----
 -------------------------------------------------------
 - >Mod menu: >R3D AC1D
 - >GAME:BLACK OPS II MP/ZM - >PS4(1.10/1.11)
